@@ -13,15 +13,12 @@ La formule de conversion est :
 
 $\text{Celsius} = (\text{Fahrenheit} − 32) \times \frac{5}{9}$
 
-**Signature de la fonction :**
-
-```ts
-function convertToCelsius(temperatures: number[]): number[]
-```
+Créez une fonction fléchée `toCelsius` qui prend en paramètre un tableau de températures en Fahrenheit et retourne un nouveau tableau avec les températures converties en Celsius.
+Cette fonction doit utiliser la méthode `map()` des tableaux.
 
 ## Exemples
 
 ```ts
-const temperaturesCelsius = convertToCelsius(temperaturesFahrenheit);
+const temperaturesCelsius = toCelsius(temperaturesFahrenheit);
 console.log(temperaturesCelsius); // [0, 10, 22, -5]
 ```
